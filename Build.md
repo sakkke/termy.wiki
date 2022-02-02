@@ -1,7 +1,7 @@
 ## Build
 
 ```bash
-./build.sh
+sudo ./build.sh
 ```
 
 ### Custom build
@@ -9,11 +9,11 @@
 **Enable `jp` profile:**
 
 ```bash
-./build.sh -p jp
+sudo ./build.sh -p jp
 ```
 
 **Add optional packages:**
 
 ```bash
-./build.sh -k linux-firmware-marvell
+sudo ./build.sh -k linux-firmware-marvell
 ```
