@@ -8,6 +8,22 @@ sudo ./build.sh
 
 ### Custom build
 
+**Example:**
+
+```bash
+sudo ./build.sh \
+  -K paru-bin \
+  -k broadcom-wl \
+  -k linux-firmware-marvell \
+  -k tigervnc \
+  -p dev \
+  -p sysrq \
+  -p docker \
+  -p vivaldi \
+  -p misc \
+  -p jp
+```
+
 **Enable `jp` profile:**
 
 ```bash
