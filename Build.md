@@ -35,3 +35,9 @@ sudo ./build.sh -p jp
 ```bash
 sudo ./build.sh -k linux-firmware-marvell
 ```
+
+### Clean build
+
+```bash
+sudo ./build.sh -c
+```
