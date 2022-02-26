@@ -3,6 +3,7 @@
 ```bash
 git clone --recursive https://github.com/sakkke/termy.git
 cd termy
+sudo ./build.sh -D
 sudo ./build.sh
 ```
 
