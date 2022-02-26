@@ -2,7 +2,7 @@
 
 ### Requirements for the development environment
 
-- Arch Linux based environment (official Arch Linux, Manjaro, termy...)
+- Arch Linux based environment (official Arch Linux, Manjaro, termy, ...)
 
 ### Easy way to get started
 
