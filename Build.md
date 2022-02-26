@@ -7,6 +7,12 @@ sudo ./build.sh -D
 sudo ./build.sh
 ```
 
+1. `git` command clones `termy` repository with `recursive` option.
+`recursive` option adds submodule cloning.
+1. `cd` command changes the current directory to cloned `termy`.
+1. `sudo ./build.sh -D`: Setup the development environment
+1. `sudo ./build.sh`: Run the build script!
+
 ### Custom build
 
 Example:
