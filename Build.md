@@ -21,7 +21,22 @@ sudo ./build.sh
 
 ### Custom build
 
-Example:
+`build.sh` is the wrapper script for `makearchiso`.
+So `build.sh` receives options exactly the same `makearchiso`.
+
+#### Some typical options
+
+Option | description
+--- | ---
+`-D` | Setup development environment
+`-c` | Clean up files
+`-h` | Show help
+`-k <package_name>` | Add any package to install to the live image
+`-r` | Run the live image
+
+See descriptions of all options: `./build.sh -h`
+
+#### Example
 
 ```bash
 sudo ./build.sh \
