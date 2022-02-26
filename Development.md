@@ -68,6 +68,14 @@ Localize with `jp`:
 sudo ./build.sh -p jp
 ```
 
+## Run the built image
+
+```
+./build.sh -r
+```
+
+`./build.sh -r` runs the built image using `run_archiso` command.
+
 ## Clean up the build
 
 ```bash
