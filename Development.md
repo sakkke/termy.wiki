@@ -68,7 +68,7 @@ Localize with `jp`:
 sudo ./build.sh -p jp
 ```
 
-### Clean up the build
+## Clean up the build
 
 ```bash
 sudo ./build.sh -c
