@@ -1,5 +1,7 @@
 ## Build
 
+### Easy way to get started
+
 ```bash
 git clone --recursive https://github.com/sakkke/termy.git
 cd termy
