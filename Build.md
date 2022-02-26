@@ -8,7 +8,7 @@ sudo ./build.sh
 
 ### Custom build
 
-**Example:**
+Example:
 
 ```bash
 sudo ./build.sh \
@@ -24,7 +24,7 @@ sudo ./build.sh \
   -p jp
 ```
 
-**Add optional packages:**
+Add optional packages:
 
 ```bash
 sudo ./build.sh -k linux-firmware-marvell
@@ -32,7 +32,7 @@ sudo ./build.sh -k linux-firmware-marvell
 
 #### Localization
 
-**Example:**
+Example:
 
 ```bash
 sudo ./build.sh -p jp
