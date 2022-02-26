@@ -36,7 +36,7 @@ Option | description
 
 See descriptions of all options: `./build.sh -h`
 
-#### Example of custom build
+#### Examples of custom build
 
 ```bash
 sudo ./build.sh \
@@ -51,8 +51,6 @@ sudo ./build.sh \
   -p misc \
   -p jp
 ```
-
-Add optional packages:
 
 ```bash
 sudo ./build.sh -k linux-firmware-marvell
