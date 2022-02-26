@@ -58,7 +58,11 @@ sudo ./build.sh -k linux-firmware-marvell
 
 #### Localization
 
-Example:
+`termy` can be localized using a profile.
+The profile name for localization uses the rule of [ISO 3166-1 alpha-2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2).
+For Example, ISO 3166-1 alpha-2 code for Japan is `jp`.
+
+Localize with `jp`:
 
 ```bash
 sudo ./build.sh -p jp
