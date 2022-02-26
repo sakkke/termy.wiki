@@ -24,16 +24,18 @@ sudo ./build.sh \
   -p jp
 ```
 
-**Enable `jp` profile:**
-
-```bash
-sudo ./build.sh -p jp
-```
-
 **Add optional packages:**
 
 ```bash
 sudo ./build.sh -k linux-firmware-marvell
+```
+
+#### Localization
+
+**Example:**
+
+```bash
+sudo ./build.sh -p jp
 ```
 
 ### Clean up the build
