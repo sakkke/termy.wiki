@@ -24,7 +24,7 @@ sudo ./build.sh
 `build.sh` is the wrapper script for `makearchiso`.
 So `build.sh` receives options exactly the same `makearchiso`.
 
-#### Some typical options
+#### Some typical options of `build.sh`
 
 Option | description
 --- | ---
@@ -36,7 +36,7 @@ Option | description
 
 See descriptions of all options: `./build.sh -h`
 
-#### Example
+#### Example of custom build
 
 ```bash
 sudo ./build.sh \
