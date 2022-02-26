@@ -1,5 +1,3 @@
-## Assets
-
 - [termy icon](https://codepen.io/sakkke/pen/podPXrJ)
 - [termy wallpaper](https://codepen.io/sakkke/pen/eYeEzod)
 - [termy wallpaper alt](https://codepen.io/sakkke/pen/MWOveMe)
